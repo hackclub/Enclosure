@@ -5,6 +5,8 @@
 Instead of just sharing designs online…  
 you actually receive your creation in real life <br>
 
+A program by [@Adhyys](https://hackclub.slack.com/team/U082UPTRQU8) and sponsored by [@jps](https://hackclub.slack.com/team/U07HEH4N8UV)
+
 
 ---
 

@@ -483,6 +483,26 @@ function Hero({ onOpenGuides, isAdmin }: { onOpenGuides: () => void; isAdmin: bo
             src={PLACEHOLDER_LOGO}
             alt="Enclosure logo"
           />
+          <div className="hero-credit">
+            <span>
+              a program by{" "}
+              <a
+                href="https://hackclub.slack.com/team/U082UPTRQU8"
+                target="_blank"
+                rel="noreferrer"
+              >
+                @Adhyys
+              </a>{" "}
+              and sponsored by{" "}
+              <a
+                href="https://hackclub.slack.com/team/U07HEH4N8UV"
+                target="_blank"
+                rel="noreferrer"
+              >
+                @jps
+              </a>
+            </span>
+          </div>
           <div className="covers-wrap">
             <div className="cover-img cover-1">
               <a href="https://github.com/taciturnaxolotl/inky" target="_blank" rel="noreferrer">
