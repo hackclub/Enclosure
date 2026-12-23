@@ -67,6 +67,37 @@ body {
   filter: drop-shadow(4px 4px 0 #000);
 }
 
+/* Credit line tucked under the hero logo, nudged to the right */
+.hero .hero-credit {
+  margin: 10px 0 0;
+  padding-right: 14px;
+  text-align: right;
+  font-family: 'Patrick Hand', cursive;
+  font-size: clamp(0.85rem, 2.2vw, 1.05rem);
+  color: var(--muted);
+  position: relative;
+  z-index: 2;
+}
+
+.hero .hero-credit span {
+  display: inline-block;
+  transform: rotate(-1.5deg);
+  transform-origin: right center;
+}
+
+.hero .hero-credit a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 2px dashed var(--accent);
+  white-space: nowrap;
+}
+
+.hero .hero-credit a:hover,
+.hero .hero-credit a:focus-visible {
+  color: var(--accent2);
+  border-bottom-color: var(--accent2);
+}
+
 .covers-wrap {
   position: absolute;
   left: 0;
